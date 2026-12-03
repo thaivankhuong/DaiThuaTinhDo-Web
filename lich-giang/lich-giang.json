@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-03T12:22:38+07:00",
+ "generatedAt": "2026-12-04T06:25:06+07:00",
  "generator": "n8n phatphap (export_lich_giang.py)",
  "events": [
   {
@@ -21,24 +21,6 @@
    "status": "Draft"
   },
   {
-   "id": "43126ca90804",
-   "teacherSlug": "thien-thuan",
-   "teacherName": "Thượng tọa Thiện Thuận",
-   "title": "Khóa tu Bát Quan Trai lần 5 (Huân tu lần 138) tại Chùa Vạn Thiện",
-   "topic": null,
-   "startTime": "2026-12-06T08:00:00+07:00",
-   "endTime": null,
-   "format": "InPerson",
-   "venueName": null,
-   "venueAddress": "Chùa Vạn Thiện, Đường Nguyễn Trọng Quản, khu phố Tân Hạnh, phường Phú Mỹ, TP. Hồ Chí Minh",
-   "provinceName": "TP.HCM",
-   "mapUrl": null,
-   "onlineUrl": null,
-   "sourceUrl": "https://www.facebook.com/ThichThienThuanFanPage",
-   "verified": false,
-   "status": "Draft"
-  },
-  {
    "id": "ad7cda392ee8",
    "teacherSlug": null,
    "teacherName": null,
@@ -53,6 +35,24 @@
    "mapUrl": null,
    "onlineUrl": null,
    "sourceUrl": "https://www.facebook.com/trungtamtinhxa/posts/pfbid028sNwrnSmLfyrLgz757yzpKZtrTSHdsQCneuNKSqLVzcmNkByzFM14TxVRFT1AYxgl",
+   "verified": false,
+   "status": "Draft"
+  },
+  {
+   "id": "43126ca90804",
+   "teacherSlug": "thien-thuan",
+   "teacherName": "Thượng tọa Thiện Thuận",
+   "title": "Khóa tu Bát Quan Trai lần 5 (Huân tu lần 138) tại Chùa Vạn Thiện",
+   "topic": null,
+   "startTime": "2026-12-06T08:00:00+07:00",
+   "endTime": null,
+   "format": "InPerson",
+   "venueName": null,
+   "venueAddress": "Chùa Vạn Thiện, Đường Nguyễn Trọng Quản, khu phố Tân Hạnh, phường Phú Mỹ, TP. Hồ Chí Minh",
+   "provinceName": "TP.HCM",
+   "mapUrl": null,
+   "onlineUrl": null,
+   "sourceUrl": "https://www.facebook.com/ThichThienThuanFanPage",
    "verified": false,
    "status": "Draft"
   },
@@ -165,24 +165,6 @@
    "status": "Draft"
   },
   {
-   "id": "cd323d99b214",
-   "teacherSlug": null,
-   "teacherName": null,
-   "title": "Khóa tu Tứ niệm xứ – thuyết giảng Phật pháp Chủ Nhật tại Tịnh xá Trung Tâm",
-   "topic": null,
-   "startTime": "2026-12-20T08:00:00+07:00",
-   "endTime": "2026-12-20T17:00:00+07:00",
-   "format": "InPerson",
-   "venueName": null,
-   "venueAddress": "Giảng đường Tịnh xá Trung Tâm, 21 Nguyễn Trung Trực, phường Bình Lợi Trung, TP.HCM",
-   "provinceName": "TP.HCM",
-   "mapUrl": null,
-   "onlineUrl": null,
-   "sourceUrl": "https://www.facebook.com/trungtamtinhxa/posts/pfbid028sNwrnSmLfyrLgz757yzpKZtrTSHdsQCneuNKSqLVzcmNkByzFM14TxVRFT1AYxgl",
-   "verified": false,
-   "status": "Draft"
-  },
-  {
    "id": "27ba15cffa9e",
    "teacherSlug": "thien-thuan",
    "teacherName": "Thượng tọa Thiện Thuận",
@@ -197,6 +179,24 @@
    "mapUrl": null,
    "onlineUrl": null,
    "sourceUrl": "https://www.facebook.com/ThichThienThuanFanPage",
+   "verified": false,
+   "status": "Draft"
+  },
+  {
+   "id": "cd323d99b214",
+   "teacherSlug": null,
+   "teacherName": null,
+   "title": "Khóa tu Tứ niệm xứ – thuyết giảng Phật pháp Chủ Nhật tại Tịnh xá Trung Tâm",
+   "topic": null,
+   "startTime": "2026-12-20T08:00:00+07:00",
+   "endTime": "2026-12-20T17:00:00+07:00",
+   "format": "InPerson",
+   "venueName": null,
+   "venueAddress": "Giảng đường Tịnh xá Trung Tâm, 21 Nguyễn Trung Trực, phường Bình Lợi Trung, TP.HCM",
+   "provinceName": "TP.HCM",
+   "mapUrl": null,
+   "onlineUrl": null,
+   "sourceUrl": "https://www.facebook.com/trungtamtinhxa/posts/pfbid028sNwrnSmLfyrLgz757yzpKZtrTSHdsQCneuNKSqLVzcmNkByzFM14TxVRFT1AYxgl",
    "verified": false,
    "status": "Draft"
   },
@@ -306,6 +306,24 @@
    "onlineUrl": null,
    "sourceUrl": "https://www.facebook.com/trungtamtinhxa/posts/pfbid028sNwrnSmLfyrLgz757yzpKZtrTSHdsQCneuNKSqLVzcmNkByzFM14TxVRFT1AYxgl",
    "verified": false,
+   "status": "Draft"
+  },
+  {
+   "id": "d4c70c2b7f0c",
+   "teacherSlug": null,
+   "teacherName": null,
+   "title": "Lớp Phật pháp ứng dụng (Sư cô Thích Nữ Diệu Hạnh), Chủ Nhật hằng tuần",
+   "topic": null,
+   "startTime": "2027-01-03T18:15:00+07:00",
+   "endTime": "2027-01-03T20:15:00+07:00",
+   "format": "InPerson",
+   "venueName": "Chùa Giác Ngộ",
+   "venueAddress": "Chùa Giác Ngộ, 92 Nguyễn Chí Thanh, P. Vườn Lài, TP.HCM",
+   "provinceName": "TP.HCM",
+   "mapUrl": "https://www.google.com/maps/search/?api=1&query=Chùa Giác Ngộ, 92 Nguyễn Chí Thanh, P. Vườn Lài, TP.HCM",
+   "onlineUrl": null,
+   "sourceUrl": "https://www.facebook.com/photo/?fbid=1128079316263086",
+   "verified": true,
    "status": "Draft"
   },
   {
