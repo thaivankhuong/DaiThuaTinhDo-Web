@@ -1,7 +1,25 @@
 {
- "generatedAt": "2026-12-04T06:25:06+07:00",
+ "generatedAt": "2026-12-04T09:25:07+07:00",
  "generator": "n8n phatphap (export_lich_giang.py)",
  "events": [
+  {
+   "id": "53d4ef1b54df",
+   "teacherSlug": "tam-tam",
+   "teacherName": "Sư cô Tâm Tâm",
+   "title": "Sư cô Thích Nữ Tâm Tâm — Vi Diệu Pháp - Nghiệp (Tịnh xá Pháp Huệ-Bình Tân, CN 06/12)",
+   "topic": null,
+   "startTime": "2026-12-06T07:20:00+07:00",
+   "endTime": "2026-12-06T09:40:00+07:00",
+   "format": "InPerson",
+   "venueName": "Tịnh Xá Pháp Huệ",
+   "venueAddress": "Tịnh xá Pháp Huệ-Bình Tân, 246/31A Lê Văn Quới, P. Bình Trị Đông, Bình Tân, TP.HCM",
+   "provinceName": "TP.HCM",
+   "mapUrl": "https://www.google.com/maps/search/?api=1&query=Tịnh Xá Pháp Huệ, 246/31A Lê Văn Quới, P. Bình Hưng Hòa A, Q. Bình Tân, TP.HCM",
+   "onlineUrl": null,
+   "sourceUrl": "https://www.facebook.com/sucotamtam/posts/pfbid04VhgUwYFxH5rnRW2uJaXCAd3s2vv3obqNAf1jgUhXxhYBCkiUC7Lxa4WXUW24qehl",
+   "verified": true,
+   "status": "Draft"
+  },
   {
    "id": "26c1fcff1574",
    "teacherSlug": null,
@@ -21,24 +39,6 @@
    "status": "Draft"
   },
   {
-   "id": "ad7cda392ee8",
-   "teacherSlug": null,
-   "teacherName": null,
-   "title": "Khóa tu Bát quan trai – thuyết giảng Phật pháp Chủ Nhật tại Tịnh xá Trung Tâm",
-   "topic": null,
-   "startTime": "2026-12-06T08:00:00+07:00",
-   "endTime": "2026-12-06T17:00:00+07:00",
-   "format": "InPerson",
-   "venueName": null,
-   "venueAddress": "Giảng đường Tịnh xá Trung Tâm, 21 Nguyễn Trung Trực, phường Bình Lợi Trung, TP.HCM",
-   "provinceName": "TP.HCM",
-   "mapUrl": null,
-   "onlineUrl": null,
-   "sourceUrl": "https://www.facebook.com/trungtamtinhxa/posts/pfbid028sNwrnSmLfyrLgz757yzpKZtrTSHdsQCneuNKSqLVzcmNkByzFM14TxVRFT1AYxgl",
-   "verified": false,
-   "status": "Draft"
-  },
-  {
    "id": "43126ca90804",
    "teacherSlug": "thien-thuan",
    "teacherName": "Thượng tọa Thiện Thuận",
@@ -53,6 +53,24 @@
    "mapUrl": null,
    "onlineUrl": null,
    "sourceUrl": "https://www.facebook.com/ThichThienThuanFanPage",
+   "verified": false,
+   "status": "Draft"
+  },
+  {
+   "id": "ad7cda392ee8",
+   "teacherSlug": null,
+   "teacherName": null,
+   "title": "Khóa tu Bát quan trai – thuyết giảng Phật pháp Chủ Nhật tại Tịnh xá Trung Tâm",
+   "topic": null,
+   "startTime": "2026-12-06T08:00:00+07:00",
+   "endTime": "2026-12-06T17:00:00+07:00",
+   "format": "InPerson",
+   "venueName": null,
+   "venueAddress": "Giảng đường Tịnh xá Trung Tâm, 21 Nguyễn Trung Trực, phường Bình Lợi Trung, TP.HCM",
+   "provinceName": "TP.HCM",
+   "mapUrl": null,
+   "onlineUrl": null,
+   "sourceUrl": "https://www.facebook.com/trungtamtinhxa/posts/pfbid028sNwrnSmLfyrLgz757yzpKZtrTSHdsQCneuNKSqLVzcmNkByzFM14TxVRFT1AYxgl",
    "verified": false,
    "status": "Draft"
   },
