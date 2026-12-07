@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-07T06:19:07+07:00",
+ "generatedAt": "2026-12-07T21:23:32+07:00",
  "generator": "n8n phatphap (export_lich_giang.py)",
  "events": [
   {
@@ -39,6 +39,42 @@
    "status": "Draft"
   },
   {
+   "id": "8d27970f54ba",
+   "teacherSlug": "tam-tam",
+   "teacherName": "Sư cô Tâm Tâm",
+   "title": "Sư cô Tâm Tâm — Thuyết giảng tại Chùa An Hòa (T7 12/12)",
+   "topic": null,
+   "startTime": "2026-12-12T08:30:00+07:00",
+   "endTime": null,
+   "format": "InPerson",
+   "venueName": "Tịnh Xá Pháp Huệ",
+   "venueAddress": "Chùa An Hòa, 70/1 Quốc Lộ 1A, KP2, P. Tân Thới Hiệp, Q.12, TP.HCM",
+   "provinceName": "TP.HCM",
+   "mapUrl": "https://www.google.com/maps/search/?api=1&query=Tịnh Xá Pháp Huệ, 246/31A Lê Văn Quới, P. Bình Hưng Hòa A, Q. Bình Tân, TP.HCM",
+   "onlineUrl": null,
+   "sourceUrl": "https://www.facebook.com/photo.php?fbid=1138119552554615&set=pb.100090697436845.-2207520000&type=3",
+   "verified": true,
+   "status": "Draft"
+  },
+  {
+   "id": "036fb75f6332",
+   "teacherSlug": "tam-tam",
+   "teacherName": "Sư cô Tâm Tâm",
+   "title": "Sư cô Tâm Tâm — Lớp Vi Diệu Pháp (CN 13/12)",
+   "topic": null,
+   "startTime": "2026-12-13T07:20:00+07:00",
+   "endTime": "2026-12-13T09:40:00+07:00",
+   "format": "InPerson",
+   "venueName": "Tịnh Xá Pháp Huệ",
+   "venueAddress": "Tịnh Xá Pháp Huệ, 246/31A Lê Văn Quới, P. Bình Trị Đông, Q. Bình Tân, TP.HCM",
+   "provinceName": "TP.HCM",
+   "mapUrl": "https://www.google.com/maps/search/?api=1&query=Tịnh Xá Pháp Huệ, 246/31A Lê Văn Quới, P. Bình Hưng Hòa A, Q. Bình Tân, TP.HCM",
+   "onlineUrl": null,
+   "sourceUrl": "https://www.facebook.com/photo.php?fbid=1138120032554567&set=pb.100090697436845.-2207520000&type=3",
+   "verified": true,
+   "status": "Draft"
+  },
+  {
    "id": "e3a6f3d4f04a",
    "teacherSlug": null,
    "teacherName": null,
@@ -54,6 +90,24 @@
    "onlineUrl": null,
    "sourceUrl": "https://www.facebook.com/trungtamtinhxa/posts/pfbid028sNwrnSmLfyrLgz757yzpKZtrTSHdsQCneuNKSqLVzcmNkByzFM14TxVRFT1AYxgl",
    "verified": false,
+   "status": "Draft"
+  },
+  {
+   "id": "068fcb37b6a0",
+   "teacherSlug": "tam-tam",
+   "teacherName": "Sư cô Tâm Tâm",
+   "title": "Sư cô Tâm Tâm — Thuyết giảng, Khóa tu Niệm Phật (CN 13/12)",
+   "topic": null,
+   "startTime": "2026-12-13T15:00:00+07:00",
+   "endTime": null,
+   "format": "InPerson",
+   "venueName": "Tịnh Xá Pháp Huệ",
+   "venueAddress": "Tịnh Xá Trung Tâm, 21 Nguyễn Trung Trực, P. Bình Lợi Trung, Q. Bình Thạnh, TP.HCM",
+   "provinceName": "TP.HCM",
+   "mapUrl": "https://www.google.com/maps/search/?api=1&query=Tịnh Xá Pháp Huệ, 246/31A Lê Văn Quới, P. Bình Hưng Hòa A, Q. Bình Tân, TP.HCM",
+   "onlineUrl": null,
+   "sourceUrl": "https://www.facebook.com/photo.php?fbid=1138120535887850&set=pb.100090697436845.-2207520000&type=3",
+   "verified": true,
    "status": "Draft"
   },
   {
